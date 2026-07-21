@@ -1,0 +1,2770 @@
+[
+{
+  "policy_type": "leave",
+  "policy_name": "Leave Management Policy",
+  "questions": [
+    {
+      "question_code": "provide_casual_leave",
+      "question_text": "Do you provide casual leave to employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": ["casual_leave_days"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "casual_leave_days",
+      "question_text": "How many casual leave days will you provide per year?\n\n• Most companies in India offer between 7 to 12 days per year.",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "Enter the number of days (e.g., 10)",
+      "order": 2,
+      "is_active": true
+    },
+    {
+      "question_code": "provide_sick_leave",
+      "question_text": "Do you provide sick leave to employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 3,
+      "is_active": true,
+      "conditional_questions": ["sick_leave_days"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "sick_leave_days",
+      "question_text": "How many sick leave days will you allow per year?\n\n• Common practice is between 7 to 12 days annually.",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "Enter the number of days (e.g., 8)",
+      "order": 4,
+      "is_active": true
+    },
+    {
+      "question_code": "provide_annual_leave",
+      "question_text": "Do you offer annual (privilege) leave?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 5,
+      "is_active": true,
+      "conditional_questions": ["annual_leave_days"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "annual_leave_days",
+      "question_text": "How many annual/privilege leave days will you provide per year?\n\n• Typically, companies provide between 15 to 21 days per year.",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "Enter the number of days (e.g., 18)",
+      "order": 6,
+      "is_active": true
+    },
+    {
+      "question_code": "provide_maternity_leave",
+      "question_text": "Will you provide maternity leave for women employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 7,
+      "is_active": true,
+      "conditional_questions": ["maternity_leave_policy"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "maternity_leave_policy",
+      "question_text": "Specify the maternity leave policy (e.g., '26 weeks' or 'N/A').\n\n• Statutory minimum in India is 26 weeks; some companies extend support.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '26 weeks' or 'N/A'",
+      "order": 8,
+      "is_active": true
+    },
+    {
+      "question_code": "provide_paternity_leave",
+      "question_text": "Do you provide paternity leave for male employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 9,
+      "is_active": true,
+      "conditional_questions": ["paternity_leave_days"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "paternity_leave_days",
+      "question_text": "How many paternity leave days will you provide?\n\n• Companies usually offer between 5 to 15 days.",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "Enter the number of days (e.g., 10)",
+      "order": 10,
+      "is_active": true
+    },
+    {
+      "question_code": "allow_carry_forward",
+      "question_text": "Will you allow employees to carry forward unused leave?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 11,
+      "is_active": true,
+      "conditional_questions": ["leave_carry_forward_limit"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "leave_carry_forward_limit",
+      "question_text": "What is the maximum number of days employees can carry forward?\n\n• Many companies cap this between 30 to 45 days.",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "Enter the maximum number of days (e.g., 30)",
+      "order": 12,
+      "is_active": true
+    },
+    {
+      "question_code": "allow_leave_encashment",
+      "question_text": "Do you allow encashment of unused leave?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 13,
+      "is_active": true,
+      "conditional_questions": ["leave_encashment_policy"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "leave_encashment_policy",
+      "question_text": "If encashment is allowed, specify the rules (percentage, timing, conditions) or type 'No encashment'.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'No encashment' or 'Allowed at end of year (max 50%)'",
+      "order": 14,
+      "is_active": true
+    },
+    {
+      "question_code": "require_advance_notice",
+      "question_text": "Should employees give advance notice for planned leave?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 15,
+      "is_active": true,
+      "conditional_questions": ["advance_notice_for_leave"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "advance_notice_for_leave",
+      "question_text": "How much advance notice should employees provide for planned leave?\n\n• Common practice is between 3 days and 1 week.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '7 days' or '3 days'",
+      "order": 16,
+      "is_active": true
+    },
+    {
+      "question_code": "require_medical_certificate",
+      "question_text": "Will you require a medical certificate for multiple consecutive sick days?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 17,
+      "is_active": true,
+      "conditional_questions": ["medical_certificate_requirement"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "medical_certificate_requirement",
+      "question_text": "From which day will you require a medical certificate for sick leave?\n\n• Most companies ask for it after 2 to 3 consecutive days.",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "Enter the day number (e.g., 3)",
+      "order": 18,
+      "is_active": true
+    },
+    {
+      "question_code": "direct_manager_approval",
+      "question_text": "Will direct managers approve all leave applications?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 19,
+      "is_active": true,
+      "conditional_questions": ["leave_approval_process"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "leave_approval_process",
+      "question_text": "If not direct manager only, specify the approval hierarchy (e.g., 'Manager + HR', 'HR only').",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Manager + HR' or 'HR only'",
+      "order": 20,
+      "is_active": true
+    }
+  ]
+},
+
+{
+  "policy_type": "working_hours",
+  "policy_name": "Working Hours & Attendance Policy",
+  "questions": [
+    {
+      "question_code": "fixed_working_hours",
+      "question_text": "Will your organization follow fixed working hours for all employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": ["different_timings_for_employees"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "different_timings_for_employees",
+      "question_text": "Do you want to allow different working-hour schedules for different employees or teams?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "For example: sales team 10–7, engineering team 9–6",
+      "order": 2,
+      "is_active": true,
+      "conditional_questions": ["employee_timing_details"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "employee_timing_details",
+      "question_text": "If yes, specify the variations (e.g., per team or role).",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "Describe each team’s timings or attach a policy document.",
+      "order": 3,
+      "is_active": true
+    },
+    {
+      "question_code": "standard_office_timing",
+      "question_text": "If no, do you want your standard office timing to be 9.30 AM – 6.30 PM (approx. 45 hours per week)?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 4,
+      "is_active": true,
+      "conditional_questions": ["custom_office_timing"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "custom_office_timing",
+      "question_text": "If you want different timings, specify them.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '10:00 AM – 7:00 PM' or specify weekly hours",
+      "order": 5,
+      "is_active": true
+    },
+    {
+      "question_code": "late_arrival_grace_period",
+      "question_text": "Would you like to allow a grace period for employees who arrive late?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 6,
+      "is_active": true,
+      "conditional_questions": ["grace_period_minutes"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "grace_period_minutes",
+      "question_text": "How many minutes of grace period would you prefer?",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "Enter grace period in minutes (e.g., 15)",
+      "order": 7,
+      "is_active": true
+    },
+    {
+      "question_code": "overtime_compensation",
+      "question_text": "Will employees be allowed to work overtime?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 8,
+      "is_active": true,
+      "conditional_questions": ["overtime_compensation_policy"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "overtime_compensation_policy",
+      "question_text": "If yes, how will overtime be compensated?",
+      "question_note": "• Double pay (2x the regular hourly rate) — this is legally mandatory for all overtime work",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '2x pay' or 'Double the regular hourly rate'",
+      "warning_text": "<em>Overtime must be paid at double (2×) the employee's regular wage rate, as required by the Code on Wages, 2019.<br>Important: Compensatory leave in lieu of overtime payment is NOT permitted under Indian labor law. Only double wages are legally allowed.</em>",
+      "order": 9,
+      "is_active": true
+    },
+    {
+      "question_code": "provide_breaks",
+      "question_text": "Do you want to provide 1 hour lunch break and 2 short tea breaks?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 10,
+      "is_active": true,
+      "conditional_questions": ["break_policy_details"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "break_policy_details",
+      "question_text": "If you want a different break policy, please specify.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '45-minute lunch + 2 tea breaks' or custom policy",
+      "order": 11,
+      "is_active": true
+    },
+    {
+      "question_code": "allow_work_from_home",
+      "question_text": "Will you allow employees to work in remote or hybrid arrangements?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "",
+      "order": 12,
+      "is_active": true,
+      "conditional_questions": ["work_from_home_details"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "work_from_home_details",
+      "question_text": "If yes, specify the arrangement (e.g., number of days per week, hybrid model).",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Hybrid (3 days remote)' or 'Fully remote'",
+      "order": 13,
+      "is_active": true
+    },
+    {
+      "question_code": "attendance_tracking_method",
+      "question_text": "How will you track employee attendance?",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Biometric system', 'Swipe card', or 'App-based'",
+      "order": 14,
+      "is_active": true
+    },
+    {
+      "question_code": "attendance_violations_handling",
+      "question_text": "How would you like to handle attendance violations (late arrivals, absenteeism, etc.)?",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Warning + counseling' or 'Progressive disciplinary action'",
+      "order": 15,
+      "is_active": true
+    },
+    {
+      "question_code": "company_holidays_count",
+      "question_text": "Will your company observe around 12 holidays per year, including national and local holidays?",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "Enter the number of holidays (e.g., 12)",
+      "order": 16,
+      "is_active": true
+    },
+    {
+      "question_code": "attendance_exceptions_approver",
+      "question_text": "Who should have the authority to approve attendance exceptions (e.g., late log-ins)?",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Direct managers' or 'HR'",
+      "order": 17,
+      "is_active": true
+    }
+  ]
+},
+
+{
+  "policy_type": "wages",
+  "policy_name": "Compensation & Benefits Policy",
+  "questions": [
+    {
+      "question_code": "salary_credit_date",
+      "question_text": "When would you like to credit monthly salaries to employees?\n\n• Many companies credit on the last working day of the month, while others choose the 1st-7th of the next month.\n• Which date would you prefer?",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Last working day of the month'",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "annual_performance_bonus",
+      "question_text": "Would you like to provide an annual performance bonus to employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if Yes, you will be asked the structure.",
+      "order": 2,
+      "is_active": true,
+      "conditional_questions": ["annual_performance_bonus_details"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "annual_performance_bonus_details",
+      "question_text": "If yes, what structure will you use for the annual performance bonus? (e.g., fixed % of salary, performance-linked, target-based)",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Performance-linked, up to 10% of annual CTC' or 'No bonus'",
+      "order": 3,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "provident_fund_pf_policy",
+      "question_text": "Will you follow the legal rules for Provident Fund (PF) deductions and contributions?",
+      "question_note": "Note: Both the employer and employee must each contribute 12% of the employee's basic salary every month.",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if Yes, you can confirm whether it's standard statutory PF or a custom rule.",
+      "warning_text": "<em> Under the Code on Wages, 2019, an employee's basic salary must be at least 50% of their total monthly pay (including all allowances). <br>A higher basic salary means higher PF contributions — for both the employee and employer.</em>",
+      "order": 4,
+      "is_active": true,
+      "conditional_questions": ["pf_policy_details"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "pf_policy_details",
+      "question_text": "How would you like to set up your PF policy?",
+      "question_note":"• Follow the standard statutory PF rules (recommended)\n• Use a custom PF policy (provide details below)",
+      "warning_text": "<em>Any PF policy must meet the legal minimum: the employee's basic salary must be at least 50% of total pay. <br> Going below this threshold is not allowed under the Code on Wages, 2019.</em>",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Standard statutory PF for eligible employees; extended to all employees' or 'Custom: employer contributes X% for senior roles'.",
+      "order": 5,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "health_insurance_coverage",
+      "question_text": "Will you provide health insurance coverage to employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if Yes, specify coverage amount next.",
+      "order": 6,
+      "is_active": true,
+      "conditional_questions": ["health_insurance_coverage_amount"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "health_insurance_coverage_amount",
+      "question_text": "If yes, what health insurance coverage amount will you provide? (e.g., ₹3,00,000 or ₹5,00,000)",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '₹5,00,000 family floater' or 'No coverage for dependents'.",
+      "order": 7,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "meal_benefits_policy",
+      "question_text": "Would you like to provide employees with a meal allowance or meal benefits?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if Yes, specify amount/type next.",
+      "order": 8,
+      "is_active": true,
+      "conditional_questions": ["meal_benefits_details"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "meal_benefits_details",
+      "question_text": "If yes, describe the meal benefit policy (allowance amount, coupons, or subsidised meals).",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '₹2,000 per month allowance' or 'Food coupons worth ₹1,500/month'.",
+      "order": 9,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "annual_salary_increments",
+      "question_text": "When will you process annual salary increments?\n\n• Many companies do this in April (start of financial year) or July–October (after appraisals).\n• Which month/frequency will you choose?",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'April annually' or 'After annual appraisal (July-September)'.",
+      "order": 10,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "salary_error_corrections",
+      "question_text": "If there's a salary calculation error, how quickly should it be corrected?\n\n• Most companies resolve within 2–5 working days.\n• What correction timeline would you like to set?",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Within 3 working days' or 'By next payroll cycle'.",
+      "order": 11,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "transport_allowance",
+      "question_text": "Would you like to provide a transport allowance?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if Yes, specify amount next.",
+      "order": 12,
+      "is_active": true,
+      "conditional_questions": ["transport_allowance_amount"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "transport_allowance_amount",
+      "question_text": "If yes, specify the transport allowance amount per month (e.g., ₹3,000).",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '₹3,000 per month' or 'Reimbursement for actuals'.",
+      "order": 13,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "final_settlement_timeline",
+      "question_text": "Within how many days of an employee's exit will you process their Full & Final Settlement (FnF)?",
+      "question_note": "Note: The law requires all pending wages to be paid within 2 working days of the last working day.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '45 days' or 'Within 30 days of clearance'.",
+      "warning_text": "<em>The Code on Wages, 2019 requires all outstanding wages and dues to be paid within 2 working days of an employee's last working day.<br>If your internal FnF process takes longer, ensure payments are still made within this legal deadline.</em>",
+      "order": 14,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    }
+  ]
+},
+
+
+{
+  "policy_type": "maternity",
+  "policy_name": "Maternity & Parental Leave Policy",
+  "questions": [
+    {
+      "question_code": "maternity_leave_duration",
+      "question_text": "Will you provide 26 weeks of maternity leave as per law?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify the duration next.",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": ["maternity_leave_duration_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "maternity_leave_duration_details",
+      "question_text": "If no, please specify the maternity leave duration you will provide.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '20 weeks'",
+      "order": 2,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "salary_during_maternity_leave",
+      "question_text": "Will the full period of maternity leave be on 100% salary?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify the salary structure next.",
+      "order": 3,
+      "is_active": true,
+      "conditional_questions": ["salary_during_maternity_leave_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "salary_during_maternity_leave_details",
+      "question_text": "If no, please specify the salary structure during maternity leave.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '50% salary after first 13 weeks'",
+      "order": 4,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "maternity_leave_service_requirement",
+      "question_text": "Will there be no minimum service requirement to avail maternity benefits?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify the condition next.",
+      "order": 5,
+      "is_active": true,
+      "conditional_questions": ["maternity_leave_service_requirement_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "maternity_leave_service_requirement_details",
+      "question_text": "If no, please specify the minimum service requirement to avail maternity benefits.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'At least 80 days of service in the last 12 months'",
+      "order": 6,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "paternity_leave_parental",
+      "question_text": "Will you provide paternity leave to new fathers?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if Yes, specify the duration next.",
+      "order": 7,
+      "is_active": true,
+      "conditional_questions": ["paternity_leave_parental_details"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "paternity_leave_parental_details",
+      "question_text": "If yes, please specify the paternity leave duration.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '15 days'",
+      "order": 8,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "pre_delivery_leave_policy",
+      "question_text": "Can maternity leave be taken partially (up to 6 weeks) before delivery?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your pre-delivery policy next.",
+      "order": 9,
+      "is_active": true,
+      "conditional_questions": ["pre_delivery_leave_policy_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "pre_delivery_leave_policy_details",
+      "question_text": "If no, please specify your pre-delivery leave policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Leave can be taken only post-delivery'",
+      "order": 10,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "post_maternity_work_arrangement",
+      "question_text": "Will you allow 6 months of work-from-home after maternity leave return?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify the arrangement next.",
+      "order": 11,
+      "is_active": true,
+      "conditional_questions": ["post_maternity_work_arrangement_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "post_maternity_work_arrangement_details",
+      "question_text": "If no, please specify the post-maternity work arrangement.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Flexible hours for 3 months'",
+      "order": 12,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "nursing_breaks_policy",
+      "question_text": "Will you provide daily nursing/feeding breaks for employees who are new mothers?",
+      "question_note": "Note: The law requires 2 breaks of 15 minutes each (30 minutes total per day) for breastfeeding.\n• Additional time (up to 15 minutes) will be allowed for travel to/from creche, depending upon the distance to be covered.",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your policy next.",
+      "warning_text": "<em>Under the Maternity Benefit Act (aligned with Labour Codes), nursing breaks must be provided until the child is 15 months old.<br>Requirement: Two breaks of 15 minutes each (30 minutes total), plus additional time up to 15 minutes for journey to/from creche depending upon the distance.<br>These breaks are in addition to normal rest breaks and cannot be counted as part of working hours or deducted from pay.</em>",
+      "order": 13,
+      "is_active": true,
+      "conditional_questions": ["nursing_breaks_policy_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "nursing_breaks_policy_details",
+      "question_text": "If no, please specify your nursing/feeding breaks policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '30 minutes twice a day for first 6 months'",
+      "order": 14,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "adoption_leave_policy",
+      "question_text": "Will you provide adoption leave equivalent to maternity leave?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify adoption leave duration next.",
+      "order": 15,
+      "is_active": true,
+      "conditional_questions": ["adoption_leave_policy_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "adoption_leave_policy_details",
+      "question_text": "If no, please specify the adoption leave duration.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '12 weeks for child under 3 months'",
+      "order": 16,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "extended_maternity_leave",
+      "question_text": "Can maternity leave be extended beyond statutory period (unpaid)?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if Yes, specify extension rules next.",
+      "order": 17,
+      "is_active": true,
+      "conditional_questions": ["extended_maternity_leave_details"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "extended_maternity_leave_details",
+      "question_text": "If yes, please specify the extension rules.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Up to 1 month with manager approval'",
+      "order": 18,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "job_protection_post_maternity",
+      "question_text": "Will the same job position be guaranteed after maternity leave?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your job protection policy next.",
+      "order": 19,
+      "is_active": true,
+      "conditional_questions": ["job_protection_post_maternity_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "job_protection_post_maternity_details",
+      "question_text": "If no, please specify your job protection policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Equivalent role will be offered if same role not available'",
+      "order": 20,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    }
+  ]
+},
+
+
+{
+  "policy_type": "grievance",
+  "policy_name": "Employee Grievance Policy",
+  "questions": [
+    {
+      "question_code": "grievance_committee",
+      "question_text": "Will you set up a formal Grievance Redressal Committee (GRC) to handle employee complaints?",
+      "question_note": "Note: This is legally required if your company has 20 or more employees.",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your approach next.",
+      "warning_text": "<em>The Industrial Relations Code, 2020 makes it mandatory for every workplace with 20 or more workers to have a Grievance Redressal Committee. <br>Not having one is a legal violation and can result in penalties.</em>",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": ["grievance_committee_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_committee_details",
+      "question_text": "If no, please specify your approach to grievance redressal.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Handled via HR directly without formal committee'",
+      "order": 2,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "grievance_committee_size",
+      "question_text": "Will the committee have around 5 members?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify the number of members next.",
+      "order": 3,
+      "is_active": true,
+      "conditional_questions": ["grievance_committee_size_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_committee_size_details",
+      "question_text": "If no, how many members will be on the Grievance Redressal Committee?",
+      "question_note": "Note:\n• The committee must have equal members from management and employees.\n• Maximum allowed: 10 members total.\n• Women workers must be represented proportionally (e.g., if 30% of your workforce is women, at least 30% of committee members must be women).",
+      "warning_text": "<em>The Industrial Relations Code, 2020 requires equal representation from employer and employees on the committee (up to 10 members total).<br>Important: Women workers must be represented on the committee in proportion to their share of the total workforce — this is a legal requirement. For example, if 30% of your employees are women, at least 30% of committee members must be women.</em>",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "e.g., '3 or 7'",
+      "order": 4,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "grievance_anonymous_complaints",
+      "question_text": "Will you accept anonymous grievance complaints?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify the requirements next.",
+      "order": 5,
+      "is_active": true,
+      "conditional_questions": ["grievance_anonymous_complaints_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_anonymous_complaints_details",
+      "question_text": "If no, please specify the requirements for submitting grievances.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Grievances must include employee identity for processing'",
+      "order": 6,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "grievance_resolution_timeline",
+      "question_text": "Will grievances be resolved within 45 days maximum?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your resolution timeline next.",
+      "order": 7,
+      "is_active": true,
+      "conditional_questions": ["grievance_resolution_timeline_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_resolution_timeline_details",
+      "question_text": "If no, please specify your grievance resolution timeline.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Resolved within 60 days'",
+      "order": 8,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "grievance_appeal_rights",
+      "question_text": "Can employees appeal if not satisfied with grievance resolution?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify if resolution is final next.",
+      "order": 9,
+      "is_active": true,
+      "conditional_questions": ["grievance_appeal_rights_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_appeal_rights_details",
+      "question_text": "If no, please specify if grievance resolution is final.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Resolution is final; no further appeal allowed'",
+      "order": 10,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "grievance_submission_method",
+      "question_text": "Will you provide an online portal for submitting grievances?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify the method next.",
+      "order": 11,
+      "is_active": true,
+      "conditional_questions": ["grievance_submission_method_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_submission_method_details",
+      "question_text": "If no, please specify the method for submitting grievances.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Via email to HR or in-person submission'",
+      "order": 12,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "grievance_anti_retaliation_policy",
+      "question_text": "Will you have an anti-retaliation policy to protect employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify next.",
+      "order": 13,
+      "is_active": true,
+      "conditional_questions": ["grievance_anti_retaliation_policy_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_anti_retaliation_policy_details",
+      "question_text": "If no, please specify your approach to protect employees from retaliation.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Handled case-by-case through HR'",
+      "order": 14,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "grievance_eligibility",
+      "question_text": "Can all employees, including contract staff, file grievances?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify eligibility next.",
+      "order": 15,
+      "is_active": true,
+      "conditional_questions": ["grievance_eligibility_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_eligibility_details",
+      "question_text": "If no, please specify employee eligibility for filing grievances.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Only full-time employees are eligible'",
+      "order": 16,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "grievance_confidentiality",
+      "question_text": "Will all grievance proceedings remain confidential?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your confidentiality policy next.",
+      "order": 17,
+      "is_active": true,
+      "conditional_questions": ["grievance_confidentiality_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_confidentiality_details",
+      "question_text": "If no, please specify your grievance confidentiality policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Confidentiality is maintained as far as legally possible'",
+      "order": 18,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "grievance_manager_training",
+      "question_text": "Will managers receive mandatory grievance handling training?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your training approach next.",
+      "order": 19,
+      "is_active": true,
+      "conditional_questions": ["grievance_manager_training_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "grievance_manager_training_details",
+      "question_text": "If no, please specify your approach to manager grievance handling training.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Optional training sessions provided on request'",
+      "order": 20,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    }
+  ]
+},
+
+{
+  "policy_type": "remote_work",
+  "policy_name": "Remote Work & Hybrid Policy",
+  "questions": [
+    {
+      "question_code": "remote_work_eligibility",
+      "question_text": "Will your organization allow employees to work from home?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your approach next.",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": ["remote_work_eligibility_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_eligibility_details",
+      "question_text": "If no, please specify office-only or alternative approach.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Office-only or hybrid approval by manager'",
+      "order": 2,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "remote_work_frequency",
+      "question_text": "Will employees be allowed to work remotely 2 days per week?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify the frequency next.",
+      "order": 3,
+      "is_active": true,
+      "conditional_questions": ["remote_work_frequency_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_frequency_details",
+      "question_text": "If no, please specify the frequency of remote work.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., '1 day per week or flexible schedule'",
+      "order": 4,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "remote_work_equipment_support",
+      "question_text": "Will you provide laptops and equipment for remote work?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify equipment policy next.",
+      "order": 5,
+      "is_active": true,
+      "conditional_questions": ["remote_work_equipment_support_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_equipment_support_details",
+      "question_text": "If no, please specify equipment policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Employees must use their own devices; reimbursement provided for peripherals'",
+      "order": 6,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "remote_work_internet_reimbursement",
+      "question_text": "Will you reimburse employees (e.g., ₹2,000/month) for internet/utilities?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify reimbursement policy next.",
+      "order": 7,
+      "is_active": true,
+      "conditional_questions": ["remote_work_internet_reimbursement_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_internet_reimbursement_details",
+      "question_text": "If no, please specify reimbursement policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'No reimbursement provided; employees cover own internet'",
+      "order": 8,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "remote_work_core_hours",
+      "question_text": "Will remote employees follow core working hours (11 AM-3 PM)?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify availability rules next.",
+      "order": 9,
+      "is_active": true,
+      "conditional_questions": ["remote_work_core_hours_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_core_hours_details",
+      "question_text": "If no, please specify your availability rules.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Flexible hours based on team agreement'",
+      "order": 10,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "remote_work_check_ins",
+      "question_text": "Will remote employees do daily check-ins?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify frequency next.",
+      "order": 11,
+      "is_active": true,
+      "conditional_questions": ["remote_work_check_ins_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_check_ins_details",
+      "question_text": "If no, please specify check-in frequency.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Weekly team check-in via video call'",
+      "order": 12,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "remote_work_security_access",
+      "question_text": "Is VPN usage mandatory for remote system access?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your approach next.",
+      "order": 13,
+      "is_active": true,
+      "conditional_questions": ["remote_work_security_access_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_security_access_details",
+      "question_text": "If no, please specify alternative security access policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'VPN optional; restricted access via SSO and MFA'",
+      "order": 14,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "remote_work_eligibility_criteria",
+      "question_text": "Is a minimum performance rating required for remote work?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify criteria next.",
+      "order": 15,
+      "is_active": true,
+      "conditional_questions": ["remote_work_eligibility_criteria_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_eligibility_criteria_details",
+      "question_text": "If no, please specify eligibility criteria for remote work.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'All employees may apply regardless of rating'",
+      "order": 16,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "remote_work_approval",
+      "question_text": "Will direct managers approve remote work requests?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify approval authority next.",
+      "order": 17,
+      "is_active": true,
+      "conditional_questions": ["remote_work_approval_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_approval_details",
+      "question_text": "If no, please specify approval authority for remote work.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'HR or department head approval required'",
+      "order": 18,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "remote_work_right_to_disconnect",
+      "question_text": "Do remote employees have the right to disconnect after hours?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify after-hours expectations next.",
+      "order": 19,
+      "is_active": true,
+      "conditional_questions": ["remote_work_right_to_disconnect_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "remote_work_right_to_disconnect_details",
+      "question_text": "If no, please specify after-hours expectations.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Employees may be contacted as needed during emergencies'",
+      "order": 20,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    }
+  ]
+},
+
+
+{
+  "policy_type": "posh",
+  "policy_name": "POSH Policy",
+  "questions": [
+    {
+      "question_code": "posh_internal_committee",
+      "question_text": "Will you establish an Internal Committee (IC) as per POSH law?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your compliance approach next.",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": ["posh_internal_committee_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_internal_committee_details",
+      "question_text": "If no, please specify compliance approach.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Alternative compliance measures will be implemented'",
+      "order": 2,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_committee_size",
+      "question_text": "Will the IC have around 5 members?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify committee size next.",
+      "order": 3,
+      "is_active": true,
+      "conditional_questions": ["posh_committee_size_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_committee_size_details",
+      "question_text": "If no, please specify the committee size.",
+      "field_type": "number",
+      "is_required": true,
+      "help_text": "e.g., '4 or 6 members'",
+      "order": 4,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_external_member",
+      "question_text": "Will you include an external NGO member in the IC?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify committee setup next.",
+      "order": 5,
+      "is_active": true,
+      "conditional_questions": ["posh_external_member_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_external_member_details",
+      "question_text": "If no, please specify committee setup.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'All members will be internal employees with HR oversight'",
+      "order": 6,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_complaint_reporting",
+      "question_text": "Will you provide a 24/7 complaint reporting facility?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify reporting availability next.",
+      "order": 7,
+      "is_active": true,
+      "conditional_questions": ["posh_complaint_reporting_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_complaint_reporting_details",
+      "question_text": "If no, please specify reporting availability.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Available during office hours via email/HR portal'",
+      "order": 8,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_resolution_timeline",
+      "question_text": "Will complaints be resolved within 90 days as per law?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify timeline next.",
+      "order": 9,
+      "is_active": true,
+      "conditional_questions": ["posh_resolution_timeline_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_resolution_timeline_details",
+      "question_text": "If no, please specify complaint resolution timeline.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Complaints resolved within 120 days'",
+      "order": 10,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_interim_relief",
+      "question_text": "Will you provide interim relief measures during investigations?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify support measures next.",
+      "order": 11,
+      "is_active": true,
+      "conditional_questions": ["posh_interim_relief_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_interim_relief_details",
+      "question_text": "If no, please specify interim support measures.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Leave or transfer of workstation may be provided'",
+      "order": 12,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_training",
+      "question_text": "Will annual POSH training be mandatory for all employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify training plan next.",
+      "order": 13,
+      "is_active": true,
+      "conditional_questions": ["posh_training_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_training_details",
+      "question_text": "If no, please specify your training plan.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Training will be optional for certain roles, scheduled quarterly'",
+      "order": 14,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_third_party_complaints",
+      "question_text": "Will you accept complaints from clients/vendors too?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify complaint scope next.",
+      "order": 15,
+      "is_active": true,
+      "conditional_questions": ["posh_third_party_complaints_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_third_party_complaints_details",
+      "question_text": "If no, please specify complaint scope.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Only internal employees may report complaints'",
+      "order": 16,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_committee_training",
+      "question_text": "Will IC members receive specialized training?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify training plan next.",
+      "order": 17,
+      "is_active": true,
+      "conditional_questions": ["posh_committee_training_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_committee_training_details",
+      "question_text": "If no, please specify training plan for IC members.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Training will be provided as needed by HR'",
+      "order": 18,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_annual_reports",
+      "question_text": "Will you publish annual POSH compliance reports?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify reporting method next.",
+      "order": 19,
+      "is_active": true,
+      "conditional_questions": ["posh_annual_reports_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_annual_reports_details",
+      "question_text": "If no, please specify reporting method.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Reports will be submitted to HR internally instead of District Officer'",
+      "order": 20,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+        {
+      "question_code": "posh_preventive_measures",
+      "question_text": "Will you implement preventive awareness measures (campaigns, posters, training, newsletters)?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify planned measures next.",
+      "order": 21,
+      "is_active": true,
+      "conditional_questions": ["posh_preventive_measures_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_preventive_measures_details",
+      "question_text": "If no, please specify planned preventive measures.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Quarterly awareness campaigns and training sessions planned'",
+      "order": 22,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_documentation",
+      "question_text": "Will all complaints and investigation records be documented and retained?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify documentation approach next.",
+      "order": 23,
+      "is_active": true,
+      "conditional_questions": ["posh_documentation_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_documentation_details",
+      "question_text": "If no, specify how documentation will be handled.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Records retained for 3 years internally'",
+      "order": 24,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_support_measures",
+      "question_text": "Will support be provided to complainants, witnesses, and respondents during investigation?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify support approach next.",
+      "order": 25,
+      "is_active": true,
+      "conditional_questions": ["posh_support_measures_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_support_measures_details",
+      "question_text": "If no, specify support measures provided.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Counselling and flexible work arrangements available as needed'",
+      "order": 26,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_disciplinary_action",
+      "question_text": "Will violations of POSH policy lead to disciplinary action based on severity?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify alternative consequences next.",
+      "order": 27,
+      "is_active": true,
+      "conditional_questions": ["posh_disciplinary_action_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_disciplinary_action_details",
+      "question_text": "If no, specify alternative consequences.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Alternative corrective measures will be applied as deemed appropriate by management'",
+      "order": 28,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_policy_review",
+      "question_text": "Will the POSH policy be reviewed periodically for effectiveness?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify review approach next.",
+      "order": 29,
+      "is_active": true,
+      "conditional_questions": ["posh_policy_review_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_policy_review_details",
+      "question_text": "If no, specify policy review approach.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Policy reviewed every 2 years or upon legislative changes'",
+      "order": 30,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "posh_remote_work_applicability",
+      "question_text": "Does the POSH policy apply to remote, hybrid, or client-site employees?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify scope next.",
+      "order": 31,
+      "is_active": true,
+      "conditional_questions": ["posh_remote_work_applicability_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "posh_remote_work_applicability_details",
+      "question_text": "If no, specify scope applicability.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Applicable only at office premises'",
+      "order": 32,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    }
+
+  ]
+},
+
+{
+  "policy_type": "ip",
+  "policy_name": "Intellectual Property (IP) Policy",
+  "questions": [
+    {
+      "question_code": "ip_ownership",
+      "question_text": "Will your company claim ownership of all work-related IP?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify ownership rules next.",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": ["ip_ownership_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "ip_ownership_details",
+      "question_text": "If no, specify ownership rules.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Ownership may be shared with employee if created outside work hours'",
+      "order": 2,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "ip_disclosure_requirement",
+      "question_text": "Must employees disclose all work-related creations?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify disclosure rules next.",
+      "order": 3,
+      "is_active": true,
+      "conditional_questions": ["ip_disclosure_requirement_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "ip_disclosure_requirement_details",
+      "question_text": "If no, specify disclosure rules.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Only commercially relevant creations must be disclosed'",
+      "order": 4,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "ip_reporting_timeline",
+      "question_text": "Must employees report new IP within 30 days?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify reporting timeline next.",
+      "order": 5,
+      "is_active": true,
+      "conditional_questions": ["ip_reporting_timeline_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "ip_reporting_timeline_details",
+      "question_text": "If no, specify your timeline.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Report within 60 days of creation'",
+      "order": 6,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "ip_personal_projects",
+      "question_text": "Will personal projects be excluded from company IP claims?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify policy next.",
+      "order": 7,
+      "is_active": true,
+      "conditional_questions": ["ip_personal_projects_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "ip_personal_projects_details",
+      "question_text": "If no, specify policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Company may claim ownership if created using company resources'",
+      "order": 8,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "ip_nda_duration",
+      "question_text": "Will post-employment non-disclosure obligations last 3 years?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify duration next.",
+      "order": 9,
+      "is_active": true,
+      "conditional_questions": ["ip_nda_duration_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "ip_nda_duration_details",
+      "question_text": "If no, specify duration.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Non-disclosure obligations will last 1 year'",
+      "order": 10,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "ip_patent_filing",
+      "question_text": "Will the company file patents based on commercial value?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify approach next.",
+      "order": 11,
+      "is_active": true,
+      "conditional_questions": ["ip_patent_filing_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "ip_patent_filing_details",
+      "question_text": "If no, specify.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Patents may be filed only if strategic value is identified'",
+      "order": 12,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "ip_inventor_rewards",
+      "question_text": "Will inventors receive monetary rewards?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if Yes, specify structure or recognition next.",
+      "order": 13,
+      "is_active": true,
+      "conditional_questions": ["ip_inventor_rewards_details"],
+      "skip_if": "No"
+    },
+    {
+      "question_code": "ip_inventor_rewards_details",
+      "question_text": "If yes, specify structure; if no, specify recognition.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, structured bonus; No, recognition certificate'",
+      "order": 14,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "ip_open_source_use",
+      "question_text": "Is prior approval required before using open-source/external IP?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify approval policy next.",
+      "order": 15,
+      "is_active": true,
+      "conditional_questions": ["ip_open_source_use_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "ip_open_source_use_details",
+      "question_text": "If no, specify approval policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Prior approval not required for minor open-source usage'",
+      "order": 16,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "ip_violations",
+      "question_text": "Are IP violations grounds for immediate termination?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify consequences next.",
+      "order": 17,
+      "is_active": true,
+      "conditional_questions": ["ip_violations_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "ip_violations_details",
+      "question_text": "If no, specify consequences.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Violations may result in warnings or reassignment'",
+      "order": 18,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "ip_training",
+      "question_text": "Will you provide annual IP awareness training?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify approach next.",
+      "order": 19,
+      "is_active": true,
+      "conditional_questions": ["ip_training_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "ip_training_details",
+      "question_text": "If no, specify.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Training provided as needed via online sessions or team workshops'",
+      "order": 20,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    }
+  ]
+},
+
+{
+  "policy_type": "health_safety",
+  "policy_name": "Health & Safety Policy",
+  "questions": [
+    {
+      "question_code": "hs_safety_officer",
+      "question_text": "Will you appoint a Chief Safety Officer or safety team?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify structure next.",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": ["hs_safety_officer_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_safety_officer_details",
+      "question_text": "If no, specify structure.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Safety responsibilities will be assigned to department heads'",
+      "order": 2,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "hs_training",
+      "question_text": "Is safety training mandatory for new employees within 30 days?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify requirements next.",
+      "order": 3,
+      "is_active": true,
+      "conditional_questions": ["hs_training_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_training_details",
+      "question_text": "If no, specify requirements.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Training provided within 60 days or via online sessions'",
+      "order": 4,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "hs_ppe",
+      "question_text": "Will you provide PPE free of cost?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify policy next.",
+      "order": 5,
+      "is_active": true,
+      "conditional_questions": ["hs_ppe_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_ppe_details",
+      "question_text": "If no, specify policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Employees must procure PPE themselves; company reimburses partial cost'",
+      "order": 6,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "hs_evacuation_drills",
+      "question_text": "Will you conduct quarterly evacuation drills?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify frequency next.",
+      "order": 7,
+      "is_active": true,
+      "conditional_questions": ["hs_evacuation_drills_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_evacuation_drills_details",
+      "question_text": "If no, specify frequency.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Drills conducted semi-annually or annually'",
+      "order": 8,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "hs_first_aid",
+      "question_text": "Will you maintain trained first-aid staff on premises?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify arrangements next.",
+      "order": 9,
+      "is_active": true,
+      "conditional_questions": ["hs_first_aid_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_first_aid_details",
+      "question_text": "If no, specify arrangements.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'First-aid response outsourced to nearby medical service or on-call personnel'",
+      "order": 10,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "hs_health_checkups",
+      "question_text": "Will you provide annual health check-ups for your employees?",
+      "question_note": "Note: Annual check-ups are mandatory for all employees aged 40 years or above.",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify policy next.",
+      "warning_text": "<em>The Occupational Safety, Health and Working Conditions Code, 2020 requires annual health check-ups for all employees aged 40 and above.<br>The cost of these check-ups must be paid by the employer — it cannot be charged to employees.</em>",
+      "order": 11,
+      "is_active": true,
+      "conditional_questions": ["hs_health_checkups_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_health_checkups_details",
+      "question_text": "If no, specify policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Optional check-ups available on request or via insurance'",
+      "order": 12,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "hs_accident_reporting",
+      "question_text": "Must all workplace accidents be reported within 24 hours?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify reporting rules next.",
+      "order": 13,
+      "is_active": true,
+      "conditional_questions": ["hs_accident_reporting_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_accident_reporting_details",
+      "question_text": "If no, specify reporting rules.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Report within 48 hours or per department protocol'",
+      "order": 14,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "hs_safety_committee",
+      "question_text": "Will you form a joint management-employee safety committee?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify structure next.",
+      "order": 15,
+      "is_active": true,
+      "conditional_questions": ["hs_safety_committee_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_safety_committee_details",
+      "question_text": "If no, specify structure.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Safety responsibilities assigned to department heads without formal committee'",
+      "order": 16,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "hs_digital_records",
+      "question_text": "Will you keep digital safety records?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify method next.",
+      "order": 17,
+      "is_active": true,
+      "conditional_questions": ["hs_digital_records_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_digital_records_details",
+      "question_text": "If no, specify method.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Records will be maintained in paper format or internal spreadsheets'",
+      "order": 18,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "hs_safety_audits",
+      "question_text": "Will you conduct annual external safety audits?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify frequency next.",
+      "order": 19,
+      "is_active": true,
+      "conditional_questions": ["hs_safety_audits_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "hs_safety_audits_details",
+      "question_text": "If no, specify frequency.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Audits conducted every two years internally'",
+      "order": 20,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    }
+  ]
+},
+
+{
+    "policy_type": "anti_bribery",
+    "policy_name": "Anti-Bribery & Ethics Policy",
+    "questions": [
+        {
+            "question_code": "ethics_gifts_hospitality",
+            "question_text": "Are all gifts and hospitality from vendors/clients prohibited?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify limits/approval rules next.",
+            "order": 1,
+            "is_active": true,
+            "conditional_questions": ["ethics_gifts_hospitality_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_gifts_hospitality_details",
+            "question_text": "If no, specify limits/approval rules.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Prohibited, except for gifts below a nominal value'",
+            "order": 2,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "ethics_gift_reporting",
+            "question_text": "Must all gifts received be reported?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify reporting requirements next.",
+            "order": 3,
+            "is_active": true,
+            "conditional_questions": ["ethics_gift_reporting_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_gift_reporting_details",
+            "question_text": "If no, specify reporting requirements.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, all gifts must be reported to HR'",
+            "order": 4,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "ethics_hotline",
+            "question_text": "Will you establish a 24/7 ethics hotline?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify reporting method next.",
+            "order": 5,
+            "is_active": true,
+            "conditional_questions": ["ethics_hotline_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_hotline_details",
+            "question_text": "If no, specify reporting method.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, a 24/7 hotline will be available'",
+            "order": 6,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "ethics_training",
+            "question_text": "Will anti-bribery training be mandatory annually?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify training policy next.",
+            "order": 7,
+            "is_active": true,
+            "conditional_questions": ["ethics_training_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_training_details",
+            "question_text": "If no, specify training policy.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, mandatory annual training'",
+            "order": 8,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "ethics_facilitation_payments",
+            "question_text": "Are facilitation payments (speed money) prohibited?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify policy next.",
+            "order": 9,
+            "is_active": true,
+            "conditional_questions": ["ethics_facilitation_payments_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_facilitation_payments_details",
+            "question_text": "If no, specify policy.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, strictly prohibited'",
+            "order": 10,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "ethics_conflict_disclosure",
+            "question_text": "Must employees disclose conflicts of interest annually?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify disclosure policy next.",
+            "order": 11,
+            "is_active": true,
+            "conditional_questions": ["ethics_conflict_disclosure_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_conflict_disclosure_details",
+            "question_text": "If no, specify disclosure policy.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, annually'",
+            "order": 12,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "ethics_vendor_due_diligence",
+            "question_text": "Will you conduct due diligence on vendors/partners?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify scope next.",
+            "order": 13,
+            "is_active": true,
+            "conditional_questions": ["ethics_vendor_due_diligence_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_vendor_due_diligence_details",
+            "question_text": "If no, specify scope.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, for all high-risk vendors'",
+            "order": 14,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "ethics_violations",
+            "question_text": "Are ethics violations grounds for immediate termination?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify consequences next.",
+            "order": 15,
+            "is_active": true,
+            "conditional_questions": ["ethics_violations_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_violations_details",
+            "question_text": "If no, specify consequences.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, may lead to immediate termination'",
+            "order": 16,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "ethics_whistleblower_protection",
+            "question_text": "Will you provide whistleblower protection?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify measures next.",
+            "order": 17,
+            "is_active": true,
+            "conditional_questions": ["ethics_whistleblower_protection_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_whistleblower_protection_details",
+            "question_text": "If no, specify measures.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, strict protection and anti-retaliation policy'",
+            "order": 18,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "ethics_high_value_transactions",
+            "question_text": "Will high-value deals get enhanced approvals?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify process next.",
+            "order": 19,
+            "is_active": true,
+            "conditional_questions": ["ethics_high_value_transactions_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "ethics_high_value_transactions_details",
+            "question_text": "If no, specify process.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, require senior management approval'",
+            "order": 20,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        }
+    ]
+},
+{
+    "policy_type": "social_media",
+    "policy_name": "Social Media & Digital Policy",
+    "questions": [
+        {
+            "question_code": "social_posting_about_company",
+            "question_text": "Can employees post about your company on personal social media?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if Yes, specify guidelines; if No, confirmed prohibition next.",
+            "order": 1,
+            "is_active": true,
+            "conditional_questions": ["social_posting_about_company_details"],
+            "skip_if": "No"
+        },
+        {
+            "question_code": "social_posting_about_company_details",
+            "question_text": "If yes, specify guidelines; if no, confirmed prohibition.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, with specific guidelines' or 'No, prohibited entirely'",
+            "order": 2,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_disclaimers",
+            "question_text": "Must employees add disclaimers when posting personal views?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify requirements next.",
+            "order": 3,
+            "is_active": true,
+            "conditional_questions": ["social_disclaimers_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_disclaimers_details",
+            "question_text": "If no, specify requirements.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, a disclaimer is required'",
+            "order": 4,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_confidentiality",
+            "question_text": "Is sharing confidential company info prohibited?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify what can be shared next.",
+            "order": 5,
+            "is_active": true,
+            "conditional_questions": ["social_confidentiality_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_confidentiality_details",
+            "question_text": "If no, specify what can be shared.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, strictly prohibited'",
+            "order": 6,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_personal_use_breaks",
+            "question_text": "Can employees use personal social media during breaks only?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify usage rules next.",
+            "order": 7,
+            "is_active": true,
+            "conditional_questions": ["social_personal_use_breaks_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_personal_use_breaks_details",
+            "question_text": "If no, specify usage rules.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, personal use is restricted to breaks'",
+            "order": 8,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_company_devices",
+            "question_text": "Can company devices be used for limited personal access?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify restrictions next.",
+            "order": 9,
+            "is_active": true,
+            "conditional_questions": ["social_company_devices_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_company_devices_details",
+            "question_text": "If no, specify restrictions.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, for limited personal use'",
+            "order": 10,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_reporting_online_issues",
+            "question_text": "Must employees report negative online comments immediately?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify reporting rules next.",
+            "order": 11,
+            "is_active": true,
+            "conditional_questions": ["social_reporting_online_issues_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_reporting_online_issues_details",
+            "question_text": "If no, specify reporting rules.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, report to the marketing department'",
+            "order": 12,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_monitoring",
+            "question_text": "Will you monitor public social media posts by employees?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify monitoring policy next.",
+            "order": 13,
+            "is_active": true,
+            "conditional_questions": ["social_monitoring_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_monitoring_details",
+            "question_text": "If no, specify monitoring policy.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'No, unless a complaint is raised'",
+            "order": 14,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_training_guidelines",
+            "question_text": "Will you provide social media training/guidelines?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify approach next.",
+            "order": 15,
+            "is_active": true,
+            "conditional_questions": ["social_training_guidelines_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_training_guidelines_details",
+            "question_text": "If no, specify your approach.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, guidelines will be provided'",
+            "order": 16,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_networking_with_clients",
+            "question_text": "Can employees connect with clients on LinkedIn/pro networks?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify rules next.",
+            "order": 17,
+            "is_active": true,
+            "conditional_questions": ["social_networking_with_clients_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_networking_with_clients_details",
+            "question_text": "If no, specify rules.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, it is permitted'",
+            "order": 18,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_company_content_rights",
+            "question_text": "Does the company have the right to use and publish employee-generated images/content without additional consent?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify conditions next.",
+            "order": 19,
+            "is_active": true,
+            "conditional_questions": ["social_company_content_rights_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_company_content_rights_details",
+            "question_text": "If No, specify the conditions under which employee content can be used.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Consent required for any use of employee-generated content'",
+            "order": 20,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        },
+        {
+            "question_code": "social_violations",
+            "question_text": "Are violations subject to progressive disciplinary action?",
+            "field_type": "boolean",
+            "is_required": true,
+            "help_text": "Yes/No — if No, specify consequences next.",
+            "order": 21,
+            "is_active": true,
+            "conditional_questions": ["social_violations_details"],
+            "skip_if": "Yes"
+        },
+        {
+            "question_code": "social_violations_details",
+            "question_text": "If no, specify consequences.",
+            "field_type": "text",
+            "is_required": true,
+            "help_text": "e.g., 'Yes, subject to disciplinary action'",
+            "order": 22,
+            "is_active": true,
+            "conditional_questions": [],
+            "skip_if": ""
+        }
+    ]
+},
+
+{
+  "policy_type": "gratuity",
+  "policy_name": "Gratuity Policy",
+  "questions": [
+    {
+      "question_code": "gratuity_benefits",
+      "question_text": "Will your company pay gratuity to eligible employees?",
+      "question_note": "Gratuity is a one-time lump sum paid as a reward for long service.\n\nFormula: (15/26) × Last drawn salary × Number of completed years of service\n\nNote: 'Last drawn salary' includes Basic + Dearness Allowance (DA)",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your gratuity policy next.",
+      "warning_text": "<em>Under the Code on Social Security, 2020:<br>• Permanent employees are eligible after completing 5 years of continuous service<br>• Fixed-term/contract employees are eligible after 1 year of service, defined as:<br>&nbsp;&nbsp;- 240 days of actual work (for 6-day working weeks)<br>&nbsp;&nbsp;- 190 days of actual work (for 5-day working weeks)<br>Gratuity is a legal entitlement — it cannot be withheld.</em>",
+      "order": 1,
+      "is_active": true,
+      "conditional_questions": ["gratuity_benefits_details", "gratuity_minimum_service"],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_benefits_details",
+      "question_text": "If no, please specify your gratuity policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, as per the Act' or custom policy",
+      "order": 2,
+      "is_active": true,
+      "show_if": "No",
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_minimum_service",
+      "question_text": "Will the minimum service requirement for gratuity be 5 years, as per law?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your minimum service requirement next.",
+      "warning_text": "<em> You cannot set a service period longer than what the law allows:<br>•Permanent staff: minimum 5 years (you can only match this, not increase it)<br>• Contract employees: 1 year<br>• Fixed-term staff: minimum 1 year (mandatory — no exceptions) <br>Setting a longer period for fixed-term employees is not legally permitted.</em>",
+      "order": 3,
+      "is_active": true,
+      "show_if": "Yes",
+      "conditional_questions": ["gratuity_minimum_service_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "gratuity_minimum_service_details",
+      "question_text": "If no, what minimum service period will you require before an employee qualifies for gratuity? ",
+      "question_note": "• Standard rule: 5 years (permanent employees) — required by law\n• 1 year (contract employees) — required by law\n• Exception: 1 year (fixed-term/contract employees) — required by law",
+      "warning_text": "<em> You cannot set a service period longer than what the law allows:<br>• Permanent staff: minimum 5 years (you can only match this, not increase it)<br>• Contract employees: 1 year<br>• Fixed-term staff: minimum 1 year (mandatory — no exceptions) <br>Setting a longer period for fixed-term employees is not legally permitted.</em>",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, 5 years' or custom requirement",
+      "order": 4,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_calculation_method",
+      "question_text": "Do you want to use the 15 days' salary formula (basic + DA) for gratuity calculation?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your calculation method next.",
+      "order": 5,
+      "is_active": true,
+      "conditional_questions": ["gratuity_calculation_method_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "gratuity_calculation_method_details",
+      "question_text": "If no, please specify your calculation method.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, use the 15 days formula' or custom method",
+      "order": 6,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_maximum_limit",
+      "question_text": "Will you cap gratuity at ₹20 lakh as per the law?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your maximum limit next.",
+      "order": 7,
+      "is_active": true,
+      "conditional_questions": ["gratuity_maximum_limit_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "gratuity_maximum_limit_details",
+      "question_text": "If no, please specify your maximum limit.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, cap at ₹20 lakh' or custom limit",
+      "order": 8,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_on_resignation",
+      "question_text": "Will employees receive gratuity upon resignation after completing minimum service?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify conditions next.",
+      "order": 9,
+      "is_active": true,
+      "conditional_questions": ["gratuity_on_resignation_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "gratuity_on_resignation_details",
+      "question_text": "If no, please specify your conditions.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, upon completion of service' or custom conditions",
+      "order": 10,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_misconduct_cases",
+      "question_text": "Will gratuity be denied if an employee is terminated for misconduct?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your policy next.",
+      "order": 11,
+      "is_active": true,
+      "conditional_questions": ["gratuity_misconduct_cases_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "gratuity_misconduct_cases_details",
+      "question_text": "If no, please specify your policy.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, gratuity may be forfeited' or custom rules",
+      "order": 12,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_payment_timeline",
+      "question_text": "Will gratuity be paid within 30 days of exit, as per law?",
+      "question_note": "Note: The law requires gratuity to be paid within 30 days. If delayed, the employer must pay interest on the amount.",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your payment timeline next.",
+      "warning_text": "<em>The Payment of Gratuity Act (under Code on Social Security, 2020) requires gratuity to be paid within 30 days of the employee's last working day. <br>If payment is delayed beyond 30 days, the employer must pay simple interest on the outstanding amount.</em>",
+      "order": 13,
+      "is_active": true,
+      "conditional_questions": ["gratuity_payment_timeline_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "gratuity_payment_timeline_details",
+      "question_text": "If no, within how many days of an employee's exit will you pay their gratuity?",
+      "question_note": "Note: The law requires gratuity to be paid within 30 days. If delayed, the employer must pay interest on the amount.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, within 30 days' or custom timeline",
+      "warning_text": "<em>The Payment of Gratuity Act (under Code on Social Security, 2020) requires gratuity to be paid within 30 days of the employee's last working day. <br>If payment is delayed beyond 30 days, the employer must pay simple interest on the outstanding amount.</em>",
+      "order": 14,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_funding_arrangement",
+      "question_text": "Will you self-fund gratuity or create a trust/insurance scheme?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your funding method next.",
+      "order": 15,
+      "is_active": true,
+      "conditional_questions": ["gratuity_funding_arrangement_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "gratuity_funding_arrangement_details",
+      "question_text": "Please specify your funding method.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Self-fund' or 'Trust/Insurance scheme'",
+      "order": 16,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_department_handling",
+      "question_text": "Will the HR department handle gratuity applications and processing?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify responsible team next.",
+      "order": 17,
+      "is_active": true,
+      "conditional_questions": ["gratuity_department_handling_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "gratuity_department_handling_details",
+      "question_text": "If no, please specify the responsible team.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, HR department' or custom team",
+      "order": 18,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    },
+    {
+      "question_code": "gratuity_record_keeping",
+      "question_text": "Will you maintain digital records of gratuity transactions?",
+      "field_type": "boolean",
+      "is_required": true,
+      "help_text": "Yes/No — if No, specify your record-keeping method next.",
+      "order": 19,
+      "is_active": true,
+      "conditional_questions": ["gratuity_record_keeping_details"],
+      "skip_if": "Yes"
+    },
+    {
+      "question_code": "gratuity_record_keeping_details",
+      "question_text": "If no, please specify your record-keeping method.",
+      "field_type": "text",
+      "is_required": true,
+      "help_text": "e.g., 'Yes, digital records' or custom method",
+      "order": 20,
+      "is_active": true,
+      "conditional_questions": [],
+      "skip_if": ""
+    }
+  ]
+}
+]

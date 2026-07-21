@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -maxdepth 1 -iname \"docker*\" -o -maxdepth 1 -iname \"*.yml\" -o -maxdepth 1 -iname \"*.yaml\" -o -maxdepth 1 -iname \"Procfile\")",
+      "Bash(python -c ' *)",
+      "Bash(pip install *)"
+    ]
+  }
+}
